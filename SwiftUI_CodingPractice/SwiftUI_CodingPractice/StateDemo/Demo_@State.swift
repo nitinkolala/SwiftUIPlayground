@@ -1,5 +1,5 @@
 //
-//  ContentView.swift
+//  Demo_@State.swift
 //  SwiftUI_CodingPractice
 //
 //  Created by Nitin on 21/11/26.
@@ -9,7 +9,7 @@ import SwiftUI
 
 // A View is a struct that describes what the screen should look like.
 // SwiftUI calls `body` to build it, and calls it again whenever the data it depends on changes.
-struct ContentView: View {
+struct StateDemoView: View {
 
     // @State lets this view own a small piece of data.
     // - `counter` holds the logic and the value shown on screen (see Counter.swift).
@@ -48,5 +48,5 @@ struct ContentView: View {
 }
 
 #Preview {
-    ContentView()
+    StateDemoView()
 }

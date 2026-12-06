@@ -2,6 +2,8 @@
 //  Counter.swift
 //  SwiftUI_CodingPractice
 //
+//  Created by Nitin on 06/12/26.
+//
 
 // The counter's logic, kept separate from the view so it can be unit tested.
 struct Counter {
