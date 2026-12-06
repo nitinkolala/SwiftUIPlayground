@@ -17,6 +17,11 @@ final class SwiftUI_CodingPracticeUITests: XCTestCase {
         continueAfterFailure = false
         app = XCUIApplication()
         app.launch()
+        // Navigate to State Demo from Home screen.
+        let stateDemo = app.staticTexts["State Demo"]
+        if stateDemo.waitForExistence(timeout: 5) {
+            stateDemo.tap()
+        }
     }
 
     override func tearDownWithError() throws {
