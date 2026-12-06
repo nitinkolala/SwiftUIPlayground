@@ -27,7 +27,7 @@ struct HomeView: View {
 }
 
 // One case per demo screen. To add a demo: create its folder, then add a case with its title and destination.
-enum Demo: CaseIterable, Identifiable {
+enum Demo: CaseIterable, Identifiable, Hashable {
     case state
     case binding
 
